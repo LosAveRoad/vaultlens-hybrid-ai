@@ -1,6 +1,10 @@
 # VaultLens — Privacy-First Hybrid AI Field Triage & Sensitive Document Studio
 
 > Built for **Google #BuildHybridAI 2026** (Web + Chrome Built-in AI + Native Swift 6 / Apple Foundation Models iOS Companion).
+>
+> **Live Interactive Demo:** https://losaveroad.github.io/vaultlens-hybrid-ai/ · **GitHub Repo:** https://github.com/LosAveRoad/vaultlens-hybrid-ai
+
+![VaultLens Live Showcase](docs/vaultlens-showcase.png)
 
 **VaultLens** solves a high-stakes problem where pure-cloud AI legally and operationally fails: clinicians in rural clinics, legal aid advocates in subway housing clinics, and investigative field reporters inspect sensitive documents (trauma intake notes, emergency eviction notices, whistleblower disclosures, and field photos) in **offline or intermittent-connectivity environments** where raw PII (names, SSNs, MRNs, phone numbers, addresses, GPS coordinates) **cannot leave the device**.
 
