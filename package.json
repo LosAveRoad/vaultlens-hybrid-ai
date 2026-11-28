@@ -1,0 +1,43 @@
+{
+  "name": "vaultlens-hybrid-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VaultLens — Privacy-First Hybrid AI Field Triage & Sensitive Document Studio powered by Firebase AI Logic, Chrome Gemini Nano, Firebase App Check, and Apple Foundation Models.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "firebase-ai-logic",
+    "hybrid-ai",
+    "gemini-nano",
+    "privacy",
+    "app-check",
+    "apple-foundation-models"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "jsdom": "^31.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
