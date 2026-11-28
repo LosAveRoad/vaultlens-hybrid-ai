@@ -6,6 +6,12 @@
 ## Tagline
 Zero-leakage on-device PII privacy shield & adaptive hybrid AI field triage powered by Firebase AI Logic, Chrome Gemini Nano, and Apple Foundation Models.
 
+## Submission Links & Deliverables
+- **Live Interactive Demo:** https://losaveroad.github.io/vaultlens-hybrid-ai/
+- **Public GitHub Repository:** https://github.com/LosAveRoad/vaultlens-hybrid-ai
+- **Target Categories:** Grand Prize + Best Web Application (with Swift 6 iOS Companion in `ios-companion/VaultLensIOS/`)
+- **Demo Video (1080p, 2m27s):** Ready for YouTube upload (`vaultlens-demo-1080p.mp4`)
+
 ---
 
 ## Inspiration
